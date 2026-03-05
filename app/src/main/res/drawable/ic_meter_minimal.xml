@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Shadow for 3D Effect -->
+    <path
+        android:fillColor="#40000000"
+        android:pathData="M22,82 A40,40 0,1,1 82,82" />
+
+    <!-- Outer Rim -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M20,80 A40,40 0,1,1 80,80" />
+    
+    <!-- Speed Ticks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,80 L25,75 M80,80 L75,75 M50,10 L50,18" />
+
+    <!-- Center Pivot with Glow -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M50,50m-5,0a5,5 0,1,1 10,0a5,5 0,1,1 -10,0" />
+
+    <!-- Needle -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M48,50 L52,50 L50,20 Z" />
+</vector>

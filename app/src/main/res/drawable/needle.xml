@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    
+    <!-- Shadow/Outline for better contrast -->
+    <path
+        android:fillColor="#40000000"
+        android:pathData="M46.5,50.5 L53.5,50.5 L50,24 Z" />
+
+    <!-- Main Needle Body -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M47,50 L53,50 L50,25 Z" />
+    
+    <!-- Center Pivot with contrast border -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M50,50m-5,0a5,5 0,1,1 10,0a5,5 0,1,1 -10,0" />
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M50,50m-3,0a3,3 0,1,1 6,0a3,3 0,1,1 -6,0" />
+</vector>

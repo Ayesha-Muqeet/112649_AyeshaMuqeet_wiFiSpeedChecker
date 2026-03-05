@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">WiFi Speed Checker</string>
+    <string name="title_stability">Real-time Stability (dBm)</string>
+    <string name="label_signal_strength">Signal Strength (dBm)</string>
+    <string name="btn_who_is_on">Who is on my WiFi?</string>
+    <string name="btn_test_history">Test History</string>
+    <string name="btn_share_result">Share Result</string>
+    
+    <string name="refreshing">Refreshing...</string>
+    <string name="enable_gps">Enable GPS</string>
+    <string name="stable_connection">Stable Connection</string>
+    <string name="rec_excellent">Excellent! Your speed is perfect for 4K streaming and Gaming.</string>
+    <string name="rec_good">Good speed! It\'s great for HD video and smooth browsing.</string>
+    <string name="rec_low">Speed is a bit low. You might experience buffering in videos.</string>
+    <string name="rec_disconnected">Internet is disconnected.</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="offline">Offline</string>
+    <string name="check_connection">Check your connection.</string>
+    <string name="share_report_title">Share Report</string>
+    <string name="share_message">WiFi Report: %1$s | Speed: %2$s %3$s. Checked with WiFi Speed Pro!</string>
+    
+    <string name="ip_label">IP: %1$s</string>
+    <string name="speed_display">%1$s %2$s</string>
+    <string name="ping_label">%1$s ms</string>
+    <string name="dbm_label">%1$s dBm</string>
+    <string name="na">N/A</string>
+    <string name="zero">0</string>
+</resources>

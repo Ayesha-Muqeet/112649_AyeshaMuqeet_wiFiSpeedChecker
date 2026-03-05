@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">वाईफाई स्पीड प्रो</string>
+    <string name="refreshing">रिफ्रेश हो रहा है...</string>
+    <string name="enable_gps">GPS चालू करें</string>
+    <string name="stable_connection">स्थिर कनेक्शन</string>
+    <string name="rec_excellent">उत्कृष्ट! आपकी स्पीड 4K स्ट्रीमिंग के लिए एकदम सही है।</string>
+    <string name="rec_good">अच्छी स्पीड! यह एचडी वीडियो के लिए बहुत अच्छी है।</string>
+    <string name="rec_low">स्पीड थोड़ी कम है। वीडियो लोड होने में समय लग सकता है।</string>
+    <string name="rec_disconnected">इंटरनेट डिस्कनेक्ट हो गया है।</string>
+    <string name="disconnected">डिस्कनेक्ट</string>
+    <string name="offline">ऑफ़लाइन</string>
+    <string name="check_connection">अपना नेटवर्क चेक करें।</string>
+    <string name="share_report_title">रिपोर्ट साझा करें</string>
+    <string name="share_message">वाईफाई रिपोर्ट: %1$s | स्पीड: %2$s %3$s</string>
+    <string name="ip_label">आईपी: %1$s</string>
+    <string name="speed_display">%1$s %2$s</string>
+    <string name="ping_label">%1$s ms</string>
+    <string name="dbm_label">%1$s dBm</string>
+    <string name="na">उपलब्ध नहीं</string>
+    <string name="zero">0</string>
+</resources>

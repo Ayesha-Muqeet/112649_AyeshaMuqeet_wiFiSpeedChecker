@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Speed Pro</string>
+    <string name="refreshing">Actualizando...</string>
+    <string name="enable_gps">Activar GPS</string>
+    <string name="stable_connection">Conexión estable</string>
+    <string name="rec_excellent">¡Excelente! Tu velocidad es perfecta para streaming 4K y juegos.</string>
+    <string name="rec_good">¡Buena velocidad! Es ideal para video HD y navegación fluida.</string>
+    <string name="rec_low">La velocidad es algo baja. Podrías tener buffering en videos.</string>
+    <string name="rec_disconnected">Internet desconectado.</string>
+    <string name="disconnected">Desconectado</string>
+    <string name="offline">Fuera de línea</string>
+    <string name="check_connection">Por favor, comprueba tu conexión.</string>
+    <string name="share_report_title">Compartir informe</string>
+    <string name="share_message">Informe WiFi: %1$s | Velocidad: %2$s %3$s</string>
+    <string name="ip_label">IP: %1$s</string>
+    <string name="speed_display">%1$s %2$s</string>
+    <string name="ping_label">%1$s ms</string>
+    <string name="dbm_label">%1$s dBm</string>
+    <string name="na">N/D</string>
+    <string name="zero">0</string>
+</resources>

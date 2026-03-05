@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">واي فاي برو</string>
+    <string name="refreshing">جاري التحديث...</string>
+    <string name="enable_gps">تفعيل GPS</string>
+    <string name="stable_connection">اتصال مستقر</string>
+    <string name="rec_excellent">ممتاز! سرعتك مثالية لبث 4K والألعاب.</string>
+    <string name="rec_good">سرعة جيدة! إنها رائعة للفيديو عالي الدقة والتصفح.</string>
+    <string name="rec_low">السرعة منخفضة قليلاً. قد تواجه تقطيعاً في الفيديو.</string>
+    <string name="rec_disconnected">الإنترنت مقطوع.</string>
+    <string name="disconnected">مقطوع</string>
+    <string name="offline">غير متصل</string>
+    <string name="check_connection">يرجى التحقق من اتصالك.</string>
+    <string name="share_report_title">مشاركة التقرير</string>
+    <string name="share_message">تقرير واي فاي: %1$s | السرعة: %2$s %3$s</string>
+    <string name="ip_label">IP: %1$s</string>
+    <string name="speed_display">%1$s %2$s</string>
+    <string name="ping_label">%1$s ms</string>
+    <string name="dbm_label">%1$s dBm</string>
+    <string name="na">غير متوفر</string>
+    <string name="zero">0</string>
+</resources>

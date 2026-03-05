@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Premium Dark Grey Gradient Background -->
+    <path android:pathData="M0,0h100v100h-100z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#121212"
+                android:endX="100"
+                android:endY="100"
+                android:startColor="#333333"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Neon Green Signal Waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,40c15,-15 45,-15 60,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:alpha="0.7"
+        android:pathData="M32,52c8,-8 28,-8 36,0" />
+
+    <!-- Neon Green Lightning Bolt (Center) -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M55,45 L38,68 L50,68 L42,90 L62,62 L50,62 L55,45 Z">
+        <!-- Optional Shadow for Bolt -->
+    </path>
+    
+    <!-- Outer Circular Ring (Optional for Tech Look) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="1"
+        android:alpha="0.2"
+        android:pathData="M50,10 A40,40 0,1,1 49.9,10" />
+
+</vector>

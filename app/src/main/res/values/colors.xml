@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Light Mode Background Gradient Colors -->
+    <color name="bg_start">#E3F2FD</color>
+    <color name="bg_center">#EDE7F6</color>
+    <color name="bg_end">#F3E5F5</color>
+    
+    <!-- Card Background (Light) -->
+    <color name="card_bg">#4DFFFFFF</color>
+    
+    <!-- Accent Colors -->
+    <color name="neon_blue">#2196F3</color>
+    <color name="neon_green">#4CAF50</color>
+    <color name="neon_red">#F44336</color>
+</resources>
